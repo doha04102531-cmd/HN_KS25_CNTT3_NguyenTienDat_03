@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font: 1em sans-serif;
+}
+
+.header {
+    text-align: center;
+    background-color: #764ba2;
+    color: #ffffff;
+    height: 300px;
+    padding: 65px;
+    padding-top: 110px;
+}
+
+.click {
+    background-color: #f093fb;
+    border-radius: 30px;
+    margin-left: 560px;
+    margin-right: 560px;
+    margin-top: 40px;
+    height: 39px;
+    padding-top: 11px;
+
+}
+
+.click p:hover {
+    background-color: #ff6b9d;
+    border-radius: 30px;
+
+    padding: 10px;
+}
+
+.main {
+    background-color: #0a0e27;
+    color: #ffff;
+    padding-top: 100px;
+}
+
+.main h2 {
+    color: #ffd93d;
+}
+
+.content {
+    border-radius: 10px;
+    border: 1px solid #f093fb;
+    background-color: #2a5298;
+    height: 180px;
+    width: 850px;
+    margin-left: 300px;
+    padding-top: 30px;
+    padding-left: 35px;
+
+
+}
+
+.note {
+    background-color: #40608f;
+    height: 60px;
+    width: 600px;
+    border-radius: 10px;
+    border-left: 3px solid #ffd93d;
+}
+
+.table {
+    padding-left: 400px;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.table h2 {
+    padding-top: 50px;
+    padding-right: 400px;
+
+}
+
+.table {}
+
+th {
+
+    background-color: #764ba2;
+    border-radius: 3px;
+    border-bottom-left-radius: 1px;
+    border-bottom-right-radius: 1px;
+    padding: 20px;
+
+
+}
+
+td {
+    background-color: #1a3363;
+    padding: 20px;
+}
+
+.note2 {
+    background-color: #f5576c;
+    border-radius: 10px;
+    text-align: center;
+    width: 63%;
+    height: 80px;
+
+}
+
+.note2 p {
+    padding-top: 15px;
+}
+
+td:hover {
+    background-color: #314a8c;
+}
+
+.form {
+    background-color: #1e3c72;
+    border: 1px solid #4a69bd;
+    border-radius: 10px;
+    color: white;
+    margin-left: 400px;
+    margin-right: 400px;
+    height: 700px;
+    padding-left: 40px;
+}
+
+.form h2 {
+    color: #ffd93d;
+}
+
+label {
+    color: #ffd93d;
+}
+
+textarea {
+    background-color: #355080;
+    color: white;
+}
+
+input {
+    background-color: #355080;
+    border-radius: 5px;
+}
+
+.click2 {
+    color: white;
+    background-color: #f093fb;
+    border-radius: 10px;
+    margin-right: 500px;
+    padding-left: 10px;
+}
